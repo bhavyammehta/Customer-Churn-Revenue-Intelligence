@@ -208,15 +208,9 @@ If Power BI asks for the dataset location, reconnect it to the CSV file in the `
 ## Requirements
 
 The Python packages used in the analysis are listed in `requirements.txt`. The notebook requires Python and Jupyter Notebook. Power BI Desktop is required to open and interact with the `.pbix` dashboard.
+## Dashboard Preview
 
-## Dashboard Screenshot
-
-Add your final Power BI dashboard screenshot to `screenshots/Dashboard.png`. You can then display it here by keeping the following Markdown:
-
-```markdown
 ![Customer Churn Dashboard](screenshots/Dashboard.png)
-```
-
 ## Limitations
 
 - The analysis describes patterns in the supplied dataset; it does not prove that a particular service or payment method causes churn.
